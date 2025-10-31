@@ -1,1 +1,1 @@
-hello. from feature1 branch.
+hello. from feature1 branch. Now from feature2.
